@@ -1,0 +1,64 @@
+baseURL = "https://getadsecure.com/"
+title = "Get-ADSecure"
+theme = "PaperMod"
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+# JSON output on the home page powers the built-in search
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[params]
+  description = "Practical Active Directory security: write-ups, hardening guides, and PowerShell scripts."
+  author = "Get-ADSecure"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowCodeCopyButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowToc = true
+
+  [params.homeInfoParams]
+    Title = "Get-ADSecure"
+    Content = "Practical Active Directory security: write-ups, hardening guides, and PowerShell scripts you can use."
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/GetADSecure"
+  [[params.socialIcons]]
+    name = "rss"
+    url = "/index.xml"
+
+  # Adds a "Suggest changes" link on each post that opens the file on GitHub
+  [params.editPost]
+    URL = "https://github.com/GetADSecure/GetADSecure.github.io/tree/main/content"
+    Text = "Suggest changes"
+    appendFilePath = true
+
+[menu]
+  [[menu.main]]
+    name = "Posts"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    name = "Scripts"
+    url = "https://github.com/GetADSecure/GetADSecure.github.io/tree/main/scripts"
+    weight = 20
+  [[menu.main]]
+    name = "Tags"
+    url = "/tags/"
+    weight = 30
+  [[menu.main]]
+    name = "Archive"
+    url = "/archives/"
+    weight = 40
+  [[menu.main]]
+    name = "Search"
+    url = "/search/"
+    weight = 50
+
+[markup.highlight]
+  noClasses = false
+  lineNos = false
